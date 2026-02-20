@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cybersecurity Fundamentals for Startups</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f7fb;
+}
+
+.header {
+    background: #0b3d91;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    background: #1f5ed6;
+}
+
+.tabs button {
+    background: inherit;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    color: white;
+    transition: 0.3s;
+}
+
+.tabs button:hover {
+    background: #163e8a;
+}
+
+.tabs button.active {
+    background: #0b3d91;
+}
+
+.tabcontent {
+    display: none;
+    padding: 20px;
+    background: white;
+    min-height: 400px;
+}
+
+ul {
+    line-height: 1.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+Cybersecurity Fundamentals for Startups<br>
+Dr. Abhishek Bhushan Singhal
+</div>
+
+<div class="tabs">
+<button class="tablink" onclick="openTab(event,'why')">Why Cybersecurity Matters</button>
+<button class="tablink" onclick="openTab(event,'threats')">Common Cyber Threats</button>
+<button class="tablink" onclick="openTab(event,'risk')">Startup Risk Landscape</button>
+<button class="tablink" onclick="openTab(event,'attacks')">Types of Cyber Attacks</button>
+<button class="tablink" onclick="openTab(event,'principles')">Key Principles</button>
+<button class="tablink" onclick="openTab(event,'data')">Data Protection</button>
+<button class="tablink" onclick="openTab(event,'cloud')">Cloud Security</button>
+<button class="tablink" onclick="openTab(event,'network')">Network Security</button>
+<button class="tablink" onclick="openTab(event,'app')">Application Security</button>
+<button class="tablink" onclick="openTab(event,'endpoint')">Endpoint Security</button>
+<button class="tablink" onclick="openTab(event,'employee')">Employee Awareness</button>
+<button class="tablink" onclick="openTab(event,'incident')">Incident Response</button>
+<button class="tablink" onclick="openTab(event,'compliance')">Compliance</button>
+<button class="tablink" onclick="openTab(event,'tools')">Cybersecurity Tools</button>
+<button class="tablink" onclick="openTab(event,'checklist')">Checklist</button>
+<button class="tablink" onclick="openTab(event,'activity')">Group Activity</button>
+</div>
+
+<div id="why" class="tabcontent">
+<h2>Why Cybersecurity Matters for Startups</h2>
+<ul>
+<li>Protects customer and business data</li>
+<li>Prevents financial losses</li>
+<li>Builds customer trust</li>
+<li>Ensures business continuity</li>
+<li>Supports regulatory compliance</li>
+</ul>
+</div>
+
+<div id="threats" class="tabcontent">
+<h2>Common Cyber Threats</h2>
+<ul>
+<li>Phishing attacks</li>
+<li>Malware & ransomware</li>
+<li>Data breaches</li>
+<li>Insider threats</li>
+<li>DDoS attacks</li>
+</ul>
+</div>
+
+<div id="risk" class="tabcontent">
+<h2>Startup Risk Landscape</h2>
+<p>Startups face high exposure due to limited security budgets, lack of awareness, and rapidly evolving digital infrastructure.</p>
+</div>
+
+<div id="attacks" class="tabcontent">
+<h2>Types of Cyber Attacks</h2>
+<ul>
+<li>Network attacks</li>
+<li>Application attacks</li>
+<li>Endpoint attacks</li>
+<li>Credential theft</li>
+<li>Man-in-the-middle attacks</li>
+</ul>
+</div>
+
+<div id="principles" class="tabcontent">
+<h2>Key Cybersecurity Principles</h2>
+<ul>
+<li>Confidentiality</li>
+<li>Integrity</li>
+<li>Availability</li>
+<li>Authentication</li>
+<li>Authorization</li>
+</ul>
+</div>
+
+<div id="data" class="tabcontent">
+<h2>Data Protection Practices</h2>
+<ul>
+<li>Encryption</li>
+<li>Backup policies</li>
+<li>Access control</li>
+<li>Data masking</li>
+</ul>
+</div>
+
+<div id="cloud" class="tabcontent">
+<h2>Cloud Security Basics</h2>
+<ul>
+<li>Secure storage</li>
+<li>Identity management</li>
+<li>Cloud monitoring</li>
+</ul>
+</div>
+
+<div id="network" class="tabcontent">
+<h2>Network Security Measures</h2>
+<ul>
+<li>Firewalls</li>
+<li>VPN</li>
+<li>Intrusion detection systems</li>
+</ul>
+</div>
+
+<div id="app" class="tabcontent">
+<h2>Application Security</h2>
+<ul>
+<li>Secure coding</li>
+<li>Patch updates</li>
+<li>Code review</li>
+</ul>
+</div>
+
+<div id="endpoint" class="tabcontent">
+<h2>Endpoint Security</h2>
+<ul>
+<li>Antivirus</li>
+<li>Device encryption</li>
+<li>Remote wipe</li>
+</ul>
+</div>
+
+<div id="employee" class="tabcontent">
+<h2>Employee Awareness</h2>
+<ul>
+<li>Security training</li>
+<li>Password policies</li>
+<li>Email phishing awareness</li>
+</ul>
+</div>
+
+<div id="incident" class="tabcontent">
+<h2>Incident Response Plan</h2>
+<ul>
+<li>Detection</li>
+<li>Containment</li>
+<li>Recovery</li>
+<li>Reporting</li>
+</ul>
+</div>
+
+<div id="compliance" class="tabcontent">
+<h2>Compliance & Regulations</h2>
+<ul>
+<li>Data privacy laws</li>
+<li>Industry standards</li>
+<li>Security certifications</li>
+<li>Risk management policies</li>
+</ul>
+</div>
+
+<div id="tools" class="tabcontent">
+<h2>Cybersecurity Tools</h2>
+<ul>
+<li>SIEM Tools</li>
+<li>Firewall Systems</li>
+<li>Monitoring Tools</li>
+</ul>
+</div>
+
+<div id="checklist" class="tabcontent">
+<h2>Startup Cybersecurity Checklist</h2>
+<ul>
+<li>Strong passwords</li>
+<li>Backup systems</li>
+<li>Access controls</li>
+<li>Security audits</li>
+</ul>
+</div>
+
+<div id="activity" class="tabcontent">
+<h2>Group Activity</h2>
+<p>Discuss cybersecurity threats relevant to startups and propose mitigation strategies.</p>
+</div>
+
+<script>
+function openTab(evt, tabName) {
+    var i, tabcontent, tablink;
+    tabcontent = document.getElementsByClassName("tabcontent");
+    for (i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].style.display = "none";
+    }
+    tablink = document.getElementsByClassName("tablink");
+    for (i = 0; i < tablink.length; i++) {
+        tablink[i].className = tablink[i].className.replace(" active", "");
+    }
+    document.getElementById(tabName).style.display = "block";
+    evt.currentTarget.className += " active";
+}
+
+document.getElementsByClassName("tablink")[0].click();
+</script>
+
+</body>
+</html>
